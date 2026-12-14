@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="VANTA Studio — modern posters, flyers and websites. Ideas into impact.">
+<title>VANTA Studio | Ideas into impact</title>
+<style>
+:root{--bg:#08090c;--panel:#111319;--panel2:#171a22;--text:#f4f5f7;--muted:#a1a6b2;--red:#f04452;--line:#282c36;--silver:#c8cbd2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(8,9,12,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.15em}.brand svg{width:39px;height:39px}.brand span{font-size:17px}.brand small{display:block;color:var(--muted);font-size:8px;letter-spacing:.32em;font-weight:600;margin-top:-4px}
+nav{display:flex;gap:27px;color:#c5c8d0;font-size:13px}nav a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:white;padding:13px 20px;border-radius:7px;font-weight:750;font-size:13px;transition:.2s;border:1px solid var(--red)}
+.btn:hover{transform:translateY(-2px);background:#ff5965}.btn.ghost{background:transparent;border-color:#454a56;color:white}
+.hero{padding:112px 0 100px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(240,68,82,.16),transparent 68%);right:-100px;top:-100px;pointer-events:none}
+.eyebrow{color:var(--red);font-size:11px;font-weight:800;letter-spacing:.25em;text-transform:uppercase}
+h1{font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-.065em;margin:20px 0;max-width:800px}
+h1 em{font-style:normal;color:var(--silver)}.hero p{max-width:570px;color:var(--muted);font-size:17px;margin:25px 0 32px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-note{margin-top:65px;border-top:1px solid var(--line);padding-top:22px;color:#858b98;font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+section{padding:82px 0;border-top:1px solid rgba(255,255,255,.06)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:34px}
+h2{font-size:clamp(32px,5vw,48px);letter-spacing:-.045em;line-height:1.05;margin:10px 0}.sub{color:var(--muted);max-width:470px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:12px;padding:27px;min-height:240px;display:flex;flex-direction:column}
+.card .num{color:var(--red);font-size:11px;letter-spacing:.18em;font-weight:800}.card h3{font-size:22px;margin:28px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0 0 22px}.price{margin-top:auto;font-size:25px;font-weight:850}.price small{font-size:12px;color:var(--muted);font-weight:500}
+.work-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.work-tile{border:1px solid var(--line);border-radius:12px;min-height:230px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;background:linear-gradient(135deg,#191c25,#0e1016)}
+.work-tile:after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(240,68,82,.35);border-radius:50%;right:-45px;top:-55px;box-shadow:0 0 0 24px rgba(240,68,82,.035),0 0 0 48px rgba(240,68,82,.025)}
+.work-tile strong{font-size:28px;line-height:1.1;max-width:300px;letter-spacing:-.04em}.work-tile span{font-size:11px;color:var(--red);letter-spacing:.18em;text-transform:uppercase;font-weight:800}
+.payment{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;background:linear-gradient(135deg,#171a22,#101116);border:1px solid var(--line);border-radius:14px;padding:35px}
+.payment h2{font-size:34px}.payment p{color:var(--muted)}.steps{display:grid;gap:13px}.step{display:flex;gap:13px;align-items:flex-start;color:#d6d8de;font-size:14px}.step b{display:grid;place-items:center;flex:0 0 27px;height:27px;border-radius:50%;background:rgba(240,68,82,.14);color:var(--red);font-size:12px}
+.notice{border-left:3px solid var(--red);padding:13px 16px;background:rgba(240,68,82,.07);border-radius:0 7px 7px 0;color:#e5e6ea;font-size:13px;margin-top:18px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.email{font-size:clamp(18px,3vw,26px);font-weight:800;overflow-wrap:anywhere}.muted{color:var(--muted)}
+footer{padding:28px 0;border-top:1px solid var(--line);color:#858b98;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){nav{display:none}.hero{padding:80px 0 70px}.cards{grid-template-columns:1fr}.section-head{display:block}.section-head .sub{margin-top:14px}.work-grid,.payment,.contact{grid-template-columns:1fr}.payment{padding:25px}.brand span{font-size:15px}}
+
+.review-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:start}
+.review-panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px}
+.review-form{display:grid;gap:13px}
+.review-form label{display:grid;gap:6px;color:#d9dbe1;font-size:12px;font-weight:700}
+.review-form input,.review-form textarea,.review-form select{width:100%;background:#090b10;border:1px solid #343945;border-radius:7px;padding:12px;color:#f4f5f7;font:inherit;font-size:14px}
+.review-form textarea{min-height:110px;resize:vertical}
+.review-form input:focus,.review-form textarea:focus,.review-form select:focus{outline:2px solid rgba(240,68,82,.45);border-color:var(--red)}
+.review-hint{font-size:12px;color:var(--muted);margin:0}
+@media(max-width:760px){.review-layout{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="VANTA Studio home">
+<svg viewBox="0 0 64 64" role="img" aria-label="VANTA symbol">
+<path d="M9 12 L27 52 L44 12" fill="none" stroke="#d9dce2" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<path d="M31 52 L53 12" fill="none" stroke="#f04452" stroke-width="6" stroke-linecap="square"/>
+<path d="M8 42 C19 59 48 59 58 27" fill="none" stroke="#f04452" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+<div><span>VANTA</span><small>STUDIO</small></div>
+</a>
+<nav><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#payment">Payment</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Start a project</a>
+</div></header>
+<main id="top">
+<div class="wrap hero">
+<div class="eyebrow">Independent creative studio</div>
+<h1>Ideas into <em>impact.</em></h1>
+<p>Modern design for people and businesses with something to say. From standout posters and flyers to clean, effective websites.</p>
+<div class="actions"><a class="btn" href="#contact">Let's work together</a><a class="btn ghost" href="#services">Explore services</a></div>
+<div class="hero-note">Posters · Flyers · Websites &nbsp; / &nbsp; Thoughtful design. Clear communication.</div>
+</div>
+<section id="services"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">What we do</div><h2>Simple ideas.<br>Strong design.</h2></div><p class="sub">Choose a service and get in touch with a short description of what you need. We'll confirm the details and price before starting.</p></div>
+<div class="cards">
+<article class="card"><div class="num">01 / PRINT & DIGITAL</div><h3>Poster design</h3><p>Bold, eye-catching posters for events, promotions and announcements.</p><div class="price">$5 <small>/ starting price</small></div></article>
+<article class="card"><div class="num">02 / PRINT & DIGITAL</div><h3>Flyer design</h3><p>Clean promotional flyers that make your message easy to notice.</p><div class="price">$5 <small>/ starting price</small></div></article>
+<article class="card"><div class="num">03 / WEB</div><h3>Website creation</h3><p>Simple, modern websites to help your business build an online presence.</p><div class="price">From $10 <small>/ starting price</small></div></article>
+</div>
+<p class="muted" style="font-size:12px;margin-top:18px">Final prices depend on the project scope. Domain names, hosting, extra pages and major revisions may cost extra and will be agreed before work begins.</p>
+</div></section>
+<section id="work"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">Selected concepts</div><h2>Design with purpose.</h2></div><p class="sub">A few visual directions that show the studio's style. These are concept examples, not client projects.</p></div>
+<div class="work-grid">
+<div class="work-tile"><span>01 / Editorial</span><strong>Make your next<br>event impossible<br>to miss.</strong></div>
+<div class="work-tile"><span>02 / Digital</span><strong>A clearer online<br>presence starts here.</strong></div>
+</div>
+</div></section>
+<section id="payment"><div class="wrap">
+<div class="payment">
+<div><div class="eyebrow">How payment works</div><h2>Payment first.<br>Delivery next.</h2><p>To keep every project clear and fair, payment is required upfront before design or website work begins.</p>
+<div class="notice"><strong>Important:</strong> Final files or website handover are delivered only after the agreed payment has been received and confirmed.</div></div>
+<div class="steps">
+<div class="step"><b>1</b><span><strong>Send your request.</strong><br>Tell us what you need and share the details.</span></div>
+<div class="step"><b>2</b><span><strong>Confirm the quote.</strong><br>We agree on the price, deadline and what is included.</span></div>
+<div class="step"><b>3</b><span><strong>Receive payment details privately.</strong><br>Bank-transfer instructions are sent directly after the quote is accepted.</span></div>
+<div class="step"><b>4</b><span><strong>Pay before work starts.</strong><br>Work begins once payment is received and confirmed.</span></div>
+<div class="step"><b>5</b><span><strong>Get your finished work.</strong><br>Your final files or website handover are delivered after completion.</span></div>
+</div></div>
+<p class="muted" style="font-size:12px;margin:16px 2px 0">For your security, do not publish a full bank account number on this public website. Share payment details privately with confirmed customers, using a payment account managed with a parent or guardian.</p>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">Client feedback</div><h2>Your feedback<br>matters.</h2></div><p class="sub">Have you worked with VANTA Studio? Share your experience to help us improve and help future customers know what to expect.</p></div>
+<div class="review-layout">
+<div><div class="eyebrow">A quick note</div><h3 style="font-size:24px;margin:10px 0">Tell us how it went.</h3><p class="muted">We appreciate honest feedback about communication, the design process and the finished result.</p><p class="review-hint">Please only submit a review if you have actually used our service. Reviews are checked before being added to the website.</p></div>
+<div class="review-panel">
+<form class="review-form" id="reviewForm">
+<label>Your name<input id="reviewName" name="name" maxlength="60" required placeholder="Name or business name"></label>
+<label>Service used<select id="reviewService" name="service" required><option value="">Choose a service</option><option>Poster design</option><option>Flyer design</option><option>Website creation</option><option>Other</option></select></label>
+<label>Your rating<select id="reviewRating" name="rating" required><option value="">Choose a rating</option><option value="5/5">5 — Excellent</option><option value="4/5">4 — Very good</option><option value="3/5">3 — Good</option><option value="2/5">2 — Could improve</option><option value="1/5">1 — Needs improvement</option></select></label>
+<label>Your review<textarea id="reviewText" name="review" maxlength="1000" required placeholder="What was your experience like?"></textarea></label>
+<button class="btn" type="submit" style="cursor:pointer">Submit review by email</button>
+<p class="review-hint">This opens your email app with your review ready to send. It is not published automatically; VANTA Studio will review it first.</p>
+</form>
+</div></div></div></section>
+
+<section id="contact"><div class="wrap contact">
+<div><div class="eyebrow">Have a project in mind?</div><h2>Let's make<br>something great.</h2><p class="muted">Email your idea, the service you need and any useful references. We'll reply to confirm the scope, price and next steps.</p></div>
+<div><div class="muted" style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px">Email VANTA Studio</div><a class="email" href="mailto:VantaStudio0001@gmail.com">VantaStudio0001@gmail.com</a><p style="margin-top:25px"><a class="btn" href="mailto:VantaStudio0001@gmail.com?subject=VANTA%20Studio%20Project%20Enquiry">Send an enquiry</a></p></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 VANTA Studio. Ideas into impact.</span><span>Posters · Flyers · Websites</span></div></footer>
+
+<script>
+document.getElementById('reviewForm')?.addEventListener('submit', function(event) {
+  event.preventDefault();
+  const name = document.getElementById('reviewName').value.trim();
+  const service = document.getElementById('reviewService').value;
+  const rating = document.getElementById('reviewRating').value;
+  const review = document.getElementById('reviewText').value.trim();
+  const subject = encodeURIComponent('VANTA Studio review');
+  const body = encodeURIComponent(
+    'Name: ' + name + '\nService: ' + service + '\nRating: ' + rating +
+    '\n\nReview:\n' + review
+  );
+  window.location.href = 'mailto:VantaStudio0001@gmail.com?subject=' + subject + '&body=' + body;
+});
+</script>
+
+</body>
+</html>
